@@ -1,0 +1,8 @@
+{
+  "name": "L'Observateur",
+  "description": "Archives de L'Académie. Confidential character and world building documentation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
